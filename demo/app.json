@@ -1,0 +1,47 @@
+{
+  "title": "MySelf",
+  "description": "",
+  "company": "",
+  "copyright": "2026",
+  "lang": "en",
+  "theme": "light",
+  "flags": {
+    "custom_css": false,
+    "enable_icons": false,
+    "enable_captcha": false
+  },
+  "header_conf": {
+    "logo_source": "https://www.medicalmasses.com/static/img/logo.svg",
+    "icon_source": "https://www.medicalmasses.com/static/img/logo.svg",
+    "icon_type": "image/svg+xml",
+    "disable_navlinks": true,
+    "disable_logo": false
+  },
+  "footer_conf": {
+    "socials_list": "",
+    "disable_contact_button": true
+  },
+  "strings": {
+    "en": {
+      "text": {
+      }
+    }
+  },
+  "config": {},
+  "pipelines": {
+    "settings": { },
+    "data_templates": { },
+    "targets": { },
+    "categories": { }
+  },
+  "router": {
+    "pages": {
+      "index": {
+        "url": "./",
+        "_static": true
+      }
+    },
+    "redirect": null,
+    "service_routes": null
+  }
+}

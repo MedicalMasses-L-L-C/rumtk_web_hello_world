@@ -1,0 +1,4 @@
+[submodule "deps/rumtk"]
+	path = deps/rumtk
+	url = https://github.com/luissantosHCIT/rumtk.git
+	branch = ehr_components
